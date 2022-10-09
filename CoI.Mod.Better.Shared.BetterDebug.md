@@ -1,7 +1,6 @@
 Simple debug function for console output. With mod data. For this you have to set the following in the main class constructor.
 
 `public #Your-Constructer#()`
-
 `{` 
 
 	`ModInfo.Name = ModName;`
@@ -13,7 +12,6 @@ Simple debug function for console output. With mod data. For this you have to se
 	`ModInfo.TargetVersion = Constants.TargetSharedGameVersion;`
 
 	`ModInfo.GithubUrl = "https://github.com/Wehmeyer100/CoI.Mod.Better/releases";`
-
 `}`
 
 # Example
