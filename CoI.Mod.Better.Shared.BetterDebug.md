@@ -11,4 +11,5 @@ public #Your-Constructer#()
 
 # Example
 BetterDebug.Info("Test messages"); -> Output(Debug.LogWarning): ModName (SharedVersion : ModVersion) >> Test messages
+
 BetterDebug.Warning("Test messages"); -> Output(Debug.Log): ModName (SharedVersion : ModVersion) >> Test messages
