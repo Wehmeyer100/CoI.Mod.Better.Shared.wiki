@@ -10,10 +10,10 @@ Simple debug function for console output. With mod data. For this you have to se
 	}
 
 # Example
-`BetterDebug.Info("Test messages"); `
+	BetterDebug.Info("Test messages");
 
 _Output(Debug.LogWarning):_ ModName (SharedVersion : ModVersion) >> Test messages
 
-`BetterDebug.Warning("Test messages");`
+	BetterDebug.Warning("Test messages");
 
 _Output(Debug.Log):_ ModName (SharedVersion : ModVersion) >> Test messages
